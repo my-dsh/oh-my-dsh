@@ -67,7 +67,7 @@
   align-items: center;
   min-width: 0;
   height: 28px;
-  border-radius: 6px;
+  border-radius: var(--dsw-radius-sm);
   border: 0.5px solid var(--dsw-alias-border-default, rgba(0, 0, 0, 0.15));
   background-color: var(--dsw-alias-surface-default, transparent);
   padding: 0 8px 0 28px;
@@ -80,7 +80,7 @@
 
 .dateInputWrap:focus-within {
   border-color: var(--dsw-alias-brand-primary, #1677ff);
-  box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.1);
+  box-shadow: 0 0 0 var(--dsw-focus-ring-width) var(--dsw-focus-ring-color, var(--dsw-alias-state-business-primary));
 }
 
 .dateIcon {
@@ -196,7 +196,7 @@
 }
 
 .kpiCard {
-  border-radius: 10px;
+  border-radius: var(--dsw-radius-sm);
   border: 0.5px solid var(--dsw-alias-border-subtle, rgba(0, 0, 0, 0.06));
   background: var(--dsw-alias-surface-default, #fff);
   padding: 12px 14px;

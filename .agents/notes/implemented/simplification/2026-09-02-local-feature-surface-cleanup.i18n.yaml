@@ -1,6 +1,25 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for 2026-09-02-local-feature-surface-cleanup.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/simplification/2026-09-02-local-feature-surface-cleanup.md
-2026-09-02-local-feature-surface-cleanup.md: 97bc272651ed19d83edcc71629f22d3b2b8a8351
-2026-09-02-local-feature-surface-cleanup.zh.md: 1460f7bb6889c4c11c72323ab53d7360d10a6670
+/agent-note-clean-the-local-feature-surface-after-the-alpha-5-merge:
+  en: 2800ae1cdd43fe3e
+  zh: 46431182c68a918e
+/agent-note-clean-the-local-feature-surface-after-the-alpha-5-merge/problem:
+  en: 4e798525518f566c
+  zh: 32240b08a3329bbe
+/agent-note-clean-the-local-feature-surface-after-the-alpha-5-merge/decision:
+  en: 59d9810d584d218d
+  zh: 0346d3a46dd4b9cc
+/agent-note-clean-the-local-feature-surface-after-the-alpha-5-merge/verification:
+  en: 4681cbabbf5e36ef
+  zh: 5b89d5201e8dcd90
+/agent-note-clean-the-local-feature-surface-after-the-alpha-5-merge/alternatives-considered:
+  en: 6ec899d9ee094205
+  zh: 05c288352e7f778e
+/agent-note-clean-the-local-feature-surface-after-the-alpha-5-merge/consequences:
+  en: 78419a083c27a62b
+  zh: 37f9d255d437d031
+/agent-note-clean-the-local-feature-surface-after-the-alpha-5-merge/what-we-give-up:
+  en: d6a7541fad381d69
+  zh: b6a203b2cfd35954

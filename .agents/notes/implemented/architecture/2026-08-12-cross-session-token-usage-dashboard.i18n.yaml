@@ -1,6 +1,40 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for 2026-08-12-cross-session-token-usage-dashboard.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-12-cross-session-token-usage-dashboard.md
-2026-08-12-cross-session-token-usage-dashboard.md: c2f999174bce35170174cc611d649017541725db
-2026-08-12-cross-session-token-usage-dashboard.zh.md: 6d588fd1940649be687a72325b584784a22dedf7
+/agent-note-cross-session-token-usage-dashboard:
+  en: 876b8ad6f3cd541a
+  zh: a07cab2cc1970148
+/agent-note-cross-session-token-usage-dashboard/problem:
+  en: 3ac576ab5180e6b8
+  zh: 18919574497fd463
+/agent-note-cross-session-token-usage-dashboard/decision:
+  en: a15c7c13f167e5ac
+  zh: 63bcc2ef60c2f344
+/agent-note-cross-session-token-usage-dashboard/decision/three-delivery-architecture-host-plugin-rpc-transport-client-plugin:
+  en: d8dbfe643d231493
+  zh: da4610192676790b
+/agent-note-cross-session-token-usage-dashboard/decision/sqlite-store-with-independent-database:
+  en: e9df16ce9789376a
+  zh: da1dc8206550f807
+/agent-note-cross-session-token-usage-dashboard/decision/session-event-listener-folds-step-timing-through-the-shared-primitive:
+  en: bcc80e8c552737e5
+  zh: a44a0bb1e4d0f215
+/agent-note-cross-session-token-usage-dashboard/decision/wire-averages-are-derived-not-stored:
+  en: 1f8134a39bfe0966
+  zh: 1570f0f72d025630
+/agent-note-cross-session-token-usage-dashboard/decision/client-plugin-uses-shell-overlay-with-component-local-state:
+  en: 019bcbddfc93f444
+  zh: af6939897d36b370
+/agent-note-cross-session-token-usage-dashboard/decision/fixture-data-for-development-and-testing:
+  en: d8f481c246c0c8db
+  zh: 1d5a1f68c289b833
+/agent-note-cross-session-token-usage-dashboard/testing:
+  en: b2b05fc166080f21
+  zh: 017e9eb3fb349c94
+/agent-note-cross-session-token-usage-dashboard/alternatives-considered:
+  en: e79c30b3f0e3b0eb
+  zh: 71cbceac65e8ed36
+/agent-note-cross-session-token-usage-dashboard/consequences:
+  en: 240c8c63d7b9ab70
+  zh: 964de0488f8c6fd0

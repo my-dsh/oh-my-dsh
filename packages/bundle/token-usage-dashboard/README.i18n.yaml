@@ -1,6 +1,40 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/bundle/token-usage-dashboard/README.md
-README.md: c435acf656393f09f3778bd5a0f8b47fb09c56c1
-README.zh.md: edd7420a2ffa37cb87be8accb70fc348c3b96444
+/:
+  en: a214ecfa573b39b4
+  zh: 0538a8e25d859712
+/deepseek-ai-dsh-token-usage-dashboard:
+  en: 06194a2de54f1f1a
+  zh: 491107f65ff5ef4d
+/deepseek-ai-dsh-token-usage-dashboard/summary:
+  en: e315c816a4ae9c65
+  zh: 32131b974cdcdc9a
+/deepseek-ai-dsh-token-usage-dashboard/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 68715a20a7fe50f2
+/deepseek-ai-dsh-token-usage-dashboard/use-this-package:
+  en: bbff250eba0f1b89
+  zh: b20a47f82d8ab6e0
+/deepseek-ai-dsh-token-usage-dashboard/use-this-package/install-into-a-profile:
+  en: 64874425c9530faa
+  zh: 903b7474d1aac56f
+/deepseek-ai-dsh-token-usage-dashboard/use-this-package/what-you-get:
+  en: 28e21dff3e3d55d9
+  zh: 962bf5eabd8a1816
+/deepseek-ai-dsh-token-usage-dashboard/understand-the-implementation:
+  en: 911a191315714953
+  zh: ceac1ac31b25458c
+/deepseek-ai-dsh-token-usage-dashboard/model-experience:
+  en: 1ce273b7425515bb
+  zh: e7f1d8f8cc5023b7
+/deepseek-ai-dsh-token-usage-dashboard/model-experience/kv-cache-effect:
+  en: b47bcaf473b42b68
+  zh: acd5f2cf2ae46789
+/deepseek-ai-dsh-token-usage-dashboard/known-limitations-and-deferred-work:
+  en: 7c58e96f87f6d74e
+  zh: 5dcd5d85a4b2758c
+/deepseek-ai-dsh-token-usage-dashboard/known-limitations-and-deferred-work/dev-note:
+  en: 28729e4770089089
+  zh: 14bd976f1f6499c5

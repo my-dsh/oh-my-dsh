@@ -1,6 +1,34 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/util/step-timing/README.md
-README.md: 45b377df904263c4ae1b016009ef0087bd4dacbf
-README.zh.md: e76c03139474b1f3901656e74d2d0187381dfbc5
+/:
+  en: 727627ecaa4e028a
+  zh: 1a191ff51701fea7
+/dsh-step-timing:
+  en: 3746479e68028a57
+  zh: 3d830e97e0d0f935
+/dsh-step-timing/summary:
+  en: 6420689ded95ada4
+  zh: 26957fb88475316e
+/dsh-step-timing/table-of-contents:
+  en: 14f19a0863eb1248
+  zh: 597b68f1f44e8d6c
+/dsh-step-timing/api:
+  en: c0393efd78a3582b
+  zh: 91384d5dc1da068c
+/dsh-step-timing/usage-shape:
+  en: 9563303212f88e09
+  zh: bed9a7dd3aa172fb
+/dsh-step-timing/model-experience:
+  en: 201d931efd2f7744
+  zh: 121c40e204e09b9e
+/dsh-step-timing/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: ac98c6edf72e7d4c
+/dsh-step-timing/known-limitations-and-deferred-work:
+  en: 4c5594991d6871d9
+  zh: b79c197a3ba8218a
+/dsh-step-timing/known-limitations-and-deferred-work/dev-note:
+  en: de479fbbb3e94ee2
+  zh: c560e8118bed44cd

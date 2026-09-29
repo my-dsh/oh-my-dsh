@@ -92,7 +92,7 @@ function localMidnightMs(timeZone: string, year: number, month: number, day: num
   return midnight
 }
 
-interface GroupRow {
+type GroupRow = {
   provider: string
   model: string
   requests: number
@@ -279,7 +279,7 @@ export class SqliteTokenUsageStore extends Service implements TokenUsageStore {
   /** @inheritDoc */
   dailySummary(date: string, timeZone: string): TokenUsageDailySummary {
     const { start, end } = localDayWindow(timeZone, date)
-    const rows = this.db.prepare(SELECT_GROUPS_SQL).all(start, end) as unknown as GroupRow[]
+    const rows = this.db.prepare(SELECT_GROUPS_SQL).all(start, end) as GroupRow[]
     const totals = sumGroups(rows)
     return { date, groups: rows, totals }
   }
@@ -288,7 +288,7 @@ export class SqliteTokenUsageStore extends Service implements TokenUsageStore {
   dailySummaryRange(startDate: string, endDate: string, timeZone: string): TokenUsageDailySummary {
     const { end } = localDayWindow(timeZone, endDate)
     const { start: startBoundary } = localDayWindow(timeZone, startDate)
-    const rows = this.db.prepare(SELECT_GROUPS_SQL).all(startBoundary, end) as unknown as GroupRow[]
+    const rows = this.db.prepare(SELECT_GROUPS_SQL).all(startBoundary, end) as GroupRow[]
     const totals = sumGroups(rows)
     return { date: `${startDate}~${endDate}`, groups: rows, totals }
   }

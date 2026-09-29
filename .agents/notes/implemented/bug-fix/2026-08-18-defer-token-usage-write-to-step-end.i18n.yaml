@@ -1,6 +1,19 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for 2026-08-18-defer-token-usage-write-to-step-end.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/bug-fix/2026-08-18-defer-token-usage-write-to-step-end.md
-2026-08-18-defer-token-usage-write-to-step-end.md: 3eab6a1853801617d40d3a2baf342d8110daea50
-2026-08-18-defer-token-usage-write-to-step-end.zh.md: a43cbe139c97c21a4996ec51648a9c11594ca77f
+/agent-note-defer-the-token-usage-record-write-to-step-end-to-capture-tool-wall-time:
+  en: 60aa1e894f45ed07
+  zh: 77d769d90e296429
+/agent-note-defer-the-token-usage-record-write-to-step-end-to-capture-tool-wall-time/problem:
+  en: 976e0946eadecc30
+  zh: b1ff6c16ba101069
+/agent-note-defer-the-token-usage-record-write-to-step-end-to-capture-tool-wall-time/decision:
+  en: d48a87dea7ed4260
+  zh: c9a75bf645ab2425
+/agent-note-defer-the-token-usage-record-write-to-step-end-to-capture-tool-wall-time/alternatives-considered:
+  en: cec83dafa3796e74
+  zh: cc583b2c18937187
+/agent-note-defer-the-token-usage-record-write-to-step-end-to-capture-tool-wall-time/consequences:
+  en: 455b30317dc2e755
+  zh: 8f0f82bd9409e16e

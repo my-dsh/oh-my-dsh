@@ -1,6 +1,16 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for community-plugins.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write docs/user/guide/community-plugins.md
-community-plugins.md: 82991a03a70c85872ae45c3ad4261dca9952ec7f
-community-plugins.zh.md: 6bd5a94bb6875d858f3977a0ce46e8cd73382fc7
+/community-plugins-from-github:
+  en: 649ef8187fccab9c
+  zh: ac86a55f7fd988ec
+/community-plugins-from-github/install-one:
+  en: ae379d2568906b7c
+  zh: 48f709fbec2efe98
+/community-plugins-from-github/the-plugins:
+  en: dc48f0179dba73ed
+  zh: bee5b78975b3e193
+/community-plugins-from-github/more-detail:
+  en: af3e6e867359ddf1
+  zh: cb26c96d18393197

@@ -1,6 +1,34 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/util/zoned-time/README.md
-README.md: 0384e1871b12a3c0fa9aaa1df3b2a568dc85b237
-README.zh.md: 23ffade2397950544295c657c1f2f421851670a8
+/:
+  en: baf5d6aee6bd5759
+  zh: 142a0197402047c2
+/dsh-zoned-time:
+  en: 48c6b62558c05574
+  zh: 6555a3fd53422bd0
+/dsh-zoned-time/summary:
+  en: 9bae604ad7c120d7
+  zh: c041c4226f409fac
+/dsh-zoned-time/table-of-contents:
+  en: 383f7657a6c53126
+  zh: cd34a198d425fc24
+/dsh-zoned-time/api:
+  en: 16ca83546d9bf2cc
+  zh: f414318ee4235b95
+/dsh-zoned-time/usage-shape:
+  en: 01d61479890e8fcb
+  zh: b41695468254973e
+/dsh-zoned-time/model-experience:
+  en: ad16519a66e6f2f8
+  zh: 7d222a54bf09d387
+/dsh-zoned-time/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: ac98c6edf72e7d4c
+/dsh-zoned-time/known-limitations-and-deferred-work:
+  en: 6180819b3a8a3da4
+  zh: cca9ded5885c8ae7
+/dsh-zoned-time/known-limitations-and-deferred-work/dev-note:
+  en: 70baacf8edd3c8e8
+  zh: fcd2cb8537addc6d

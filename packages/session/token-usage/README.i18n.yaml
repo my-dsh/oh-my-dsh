@@ -1,6 +1,43 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/session/token-usage/README.md
-README.md: 83221c849e07e1988fe14be65b11d57527bee9ed
-README.zh.md: 0abc05559a0a42b757f7f30c965ac2741a8d2db0
+/:
+  en: 50d08be1ddd37d1e
+  zh: 88dbd7e24dd025fc
+/deepseek-ai-dsh-token-usage:
+  en: e7516866ccfa707c
+  zh: d979057ff0f2d017
+/deepseek-ai-dsh-token-usage/summary:
+  en: 70a07ddeae17a54b
+  zh: 1adc3343a9903735
+/deepseek-ai-dsh-token-usage/table-of-contents:
+  en: fc0e440c33e8eb2f
+  zh: 04c28c6c3d1429a5
+/deepseek-ai-dsh-token-usage/composition:
+  en: 1f74a4846bbd0239
+  zh: 4403175e293c0332
+/deepseek-ai-dsh-token-usage/the-store-contract:
+  en: de3f83a64474ad95
+  zh: e6e3f1afdcdc8281
+/deepseek-ai-dsh-token-usage/the-per-call-record:
+  en: 1b78f8c925b0f616
+  zh: 6d3e36e2fe633830
+/deepseek-ai-dsh-token-usage/the-daily-summary:
+  en: 608d132407d936e6
+  zh: e7dc7fa152e4d5be
+/deepseek-ai-dsh-token-usage/schema-versioning:
+  en: d4d2f7b8bfb5ff99
+  zh: b4072b15c546df20
+/deepseek-ai-dsh-token-usage/model-experience:
+  en: 9839376d0ac32ae4
+  zh: ca5810d48226c706
+/deepseek-ai-dsh-token-usage/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: 2064958b0754647e
+/deepseek-ai-dsh-token-usage/known-limitations-and-deferred-work:
+  en: 31dd264fc9a228b8
+  zh: 4bb3ef912309c06a
+/deepseek-ai-dsh-token-usage/known-limitations-and-deferred-work/dev-note:
+  en: 7917180e7f6ee056
+  zh: a4b895c27bdf25c8

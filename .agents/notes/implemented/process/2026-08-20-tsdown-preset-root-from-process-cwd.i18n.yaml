@@ -1,6 +1,19 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for 2026-08-20-tsdown-preset-root-from-process-cwd.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-08-20-tsdown-preset-root-from-process-cwd.md
-2026-08-20-tsdown-preset-root-from-process-cwd.md: 242313aa006da25847314add11b97d0846e88bc6
-2026-08-20-tsdown-preset-root-from-process-cwd.zh.md: 02f56218f791c9bc67c24dd20f49830750f12e34
+/agent-note-tsdown-preset-resolves-the-repository-root-from-process-cwd:
+  en: f63acec1f8f5dbe1
+  zh: f431c3ea585695e7
+/agent-note-tsdown-preset-resolves-the-repository-root-from-process-cwd/problem:
+  en: b6ca34f31e5cb6c2
+  zh: b79695d43060c529
+/agent-note-tsdown-preset-resolves-the-repository-root-from-process-cwd/decision:
+  en: 9c558c40ff1dcecb
+  zh: 0f1773aba778538f
+/agent-note-tsdown-preset-resolves-the-repository-root-from-process-cwd/alternatives-considered:
+  en: e3f96b58e3ea17fc
+  zh: c733677d23c75af4
+/agent-note-tsdown-preset-resolves-the-repository-root-from-process-cwd/consequences:
+  en: 7a3de42277a3b371
+  zh: 59b3b847fa4afa73

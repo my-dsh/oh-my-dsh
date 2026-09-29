@@ -1,6 +1,25 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for 2026-08-22-session-attention-overlay.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-22-session-attention-overlay.md
-2026-08-22-session-attention-overlay.md: c4a261d754e74a6c2fec47d77d5a759d5f0e302c
-2026-08-22-session-attention-overlay.zh.md: b305e745ffe4b56d212e9df6d3ca1b1fb0f15856
+/agent-note-session-attention-overlay-renders-a-canvas2d-3d-panel-while-the-user-owes-action:
+  en: 10ce118e2c865816
+  zh: 7c0832ce4c306edb
+/agent-note-session-attention-overlay-renders-a-canvas2d-3d-panel-while-the-user-owes-action/problem:
+  en: c4af94758f35fb72
+  zh: 76d5bc96b7bb0081
+/agent-note-session-attention-overlay-renders-a-canvas2d-3d-panel-while-the-user-owes-action/decision:
+  en: 284cbaa29666cf19
+  zh: cb463068ffc60469
+/agent-note-session-attention-overlay-renders-a-canvas2d-3d-panel-while-the-user-owes-action/alternatives-considered:
+  en: a174e44f2b45249c
+  zh: 1a6726a032a27f80
+/agent-note-session-attention-overlay-renders-a-canvas2d-3d-panel-while-the-user-owes-action/consequences:
+  en: 6f99a43eeb26b034
+  zh: 0d53bfb5b0d70b22
+/agent-note-session-attention-overlay-renders-a-canvas2d-3d-panel-while-the-user-owes-action/testing:
+  en: 710e67e4d1dd770e
+  zh: 474d73f7eb64b2f0
+/agent-note-session-attention-overlay-renders-a-canvas2d-3d-panel-while-the-user-owes-action/related:
+  en: 35993c5c4ffda1c0
+  zh: b76bb92ae5ea6daa

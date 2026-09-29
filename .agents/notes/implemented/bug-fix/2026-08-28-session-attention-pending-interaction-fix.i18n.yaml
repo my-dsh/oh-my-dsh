@@ -1,6 +1,22 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for 2026-08-28-session-attention-pending-interaction-fix.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/bug-fix/2026-08-28-session-attention-pending-interaction-fix.md
-2026-08-28-session-attention-pending-interaction-fix.md: 2618fda9b21a027e9827e9ebe7cc0684697d898c
-2026-08-28-session-attention-pending-interaction-fix.zh.md: 860a8e99ccdc8042968b7746ec9d9c77f401e72e
+/agent-note-fix-session-attention-pendinginteraction-data-flow-and-extract-standalone-bundle:
+  en: 9e072151ee3ceafb
+  zh: 98def7e9698d73ab
+/agent-note-fix-session-attention-pendinginteraction-data-flow-and-extract-standalone-bundle/problem:
+  en: 2b9d5278332a0b40
+  zh: 774b24933ac4a653
+/agent-note-fix-session-attention-pendinginteraction-data-flow-and-extract-standalone-bundle/decision:
+  en: f49a12436fa4c3f4
+  zh: 92baac3417ab9f2e
+/agent-note-fix-session-attention-pendinginteraction-data-flow-and-extract-standalone-bundle/consequences:
+  en: 299babefb708715d
+  zh: 6b1a5377297ca311
+/agent-note-fix-session-attention-pendinginteraction-data-flow-and-extract-standalone-bundle/alternatives-considered:
+  en: bae4b95054d24832
+  zh: dbfd64af622e5f78
+/agent-note-fix-session-attention-pendinginteraction-data-flow-and-extract-standalone-bundle/related:
+  en: cfa73476699922d3
+  zh: 419ca597e082e2ac

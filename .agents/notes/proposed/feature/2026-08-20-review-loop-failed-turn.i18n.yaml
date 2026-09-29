@@ -1,6 +1,43 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for 2026-08-20-review-loop-failed-turn.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/proposed/feature/2026-08-20-review-loop-failed-turn.md
-2026-08-20-review-loop-failed-turn.md: f982646a1bee8ebd1f71d01799364b1c59f94370
-2026-08-20-review-loop-failed-turn.zh.md: cc4840519fb22d2ede60f9cc0018f963f3435418
+/agent-note-session-scoped-review-loop-for-a-failed-turn:
+  en: 080cb0ef714b98ad
+  zh: 7c96603dce93bdb4
+/agent-note-session-scoped-review-loop-for-a-failed-turn/problem:
+  en: a915e0ee1b38aa2c
+  zh: cd43e38aa856191b
+/agent-note-session-scoped-review-loop-for-a-failed-turn/proposal:
+  en: 4e7040837f2be2c5
+  zh: e1191abfdf8b60d9
+/agent-note-session-scoped-review-loop-for-a-failed-turn/proposal/roles-and-freshness:
+  en: d6fffd719036c8b5
+  zh: f1e160d31fb6df9e
+/agent-note-session-scoped-review-loop-for-a-failed-turn/proposal/review-bundle:
+  en: 68e083977dc14ce8
+  zh: 8bd156f9d97cb45c
+/agent-note-session-scoped-review-loop-for-a-failed-turn/proposal/structured-verdict-and-gating:
+  en: 9804e7a3a84e99f1
+  zh: 94bf1f9e1a761f57
+/agent-note-session-scoped-review-loop-for-a-failed-turn/proposal/state-machine:
+  en: 0ce2b150e7228788
+  zh: c6db19003cbf75fd
+/agent-note-session-scoped-review-loop-for-a-failed-turn/proposal/session-log-integrity:
+  en: 5721bcd796e76a85
+  zh: 00f89528ba5217f9
+/agent-note-session-scoped-review-loop-for-a-failed-turn/proposal/model-selection:
+  en: 27d1845bb92a4e44
+  zh: dfddfed38bda60bd
+/agent-note-session-scoped-review-loop-for-a-failed-turn/proposal/where-the-mechanism-lives:
+  en: 69fe5cbfb50a1934
+  zh: 0d8fed05cc98f046
+/agent-note-session-scoped-review-loop-for-a-failed-turn/alternatives-considered:
+  en: b0ece92ac39e87c8
+  zh: 2e505b0ddd97a39f
+/agent-note-session-scoped-review-loop-for-a-failed-turn/acceptance-criteria:
+  en: 147e0caba936c9bb
+  zh: f8b15ef97714d80a
+/agent-note-session-scoped-review-loop-for-a-failed-turn/risks:
+  en: bd3e2919d9d013f6
+  zh: 61abd856cde1dd48

@@ -1,6 +1,16 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for token-usage.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write docs/subsystems/token-usage.md
-token-usage.md: 7d06977975e42f5e0716ba2c94b594fe5235adbd
-token-usage.zh.md: 6a6a1af2c84f87fe7f19b1300eaca7bb80279c37
+/token-usage:
+  en: 51824ea40aa43cc3
+  zh: bf1d0480ae79c3cb
+/token-usage/tokenusageeventrecord:
+  en: 7d502443ecb53ff5
+  zh: c54b1e008f77e79c
+/token-usage/tokenusagedailygroup:
+  en: 8abf29bdb14053b4
+  zh: 8abf29bdb14053b4
+/token-usage/tokenusagedailysummary:
+  en: 78d2d7e3358c5dec
+  zh: 7ab9b2b436851c90

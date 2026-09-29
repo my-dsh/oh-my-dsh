@@ -1,6 +1,22 @@
-# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
-# side as of the last confirmed-consistent state. Both languages carry equal authority;
-# after editing either side, bring the other along and re-record with:
+# Bilingual-pair consistency record for 2026-08-20-shared-step-timing-fold.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-20-shared-step-timing-fold.md
-2026-08-20-shared-step-timing-fold.md: 9bb8a848aea97e409cafff75e6cccfc7c4e699fe
-2026-08-20-shared-step-timing-fold.zh.md: 334a16a313c3627503819d4f5839cd2a0ed7c246
+/agent-note-shared-step-timing-fold:
+  en: 1a21566bac0c5080
+  zh: d97300a137426458
+/agent-note-shared-step-timing-fold/problem:
+  en: 35ef3c01fc66d416
+  zh: 45258ba4e4a5dde2
+/agent-note-shared-step-timing-fold/decision:
+  en: b067ceae83863e1e
+  zh: 20616d81c8bca13a
+/agent-note-shared-step-timing-fold/testing:
+  en: bf0577ad2aadff50
+  zh: 1ceecec9ba188112
+/agent-note-shared-step-timing-fold/alternatives-considered:
+  en: b699607e25819388
+  zh: da37d13068bf8122
+/agent-note-shared-step-timing-fold/consequences:
+  en: 52ec80be92a0f5bb
+  zh: a4ca05abaebc9f55
