@@ -8,7 +8,7 @@ Status: implemented
 
 本 fork 的本地特性提交（token-usage 看板、step-timing/zoned-time 工具库、session-attention）先于上游 `dsh-v0.1.2-alpha.5` 合并落地，与四个仓库门禁产生漂移：
 
-- 五个包发布了空的 `./invariant` companion（`dsh-token-usage`、`dsh-client-token-usage`、`dsh-token-usage-dashboard`、`dsh-step-timing`、`dsh-zoned-time`），各带一个源文件、公开子路径、发布条目、invariant 专属依赖边与 TypeScript 引用——正是 [omit-unneeded-invariant-companions](2026-08-28-omit-unneeded-invariant-companions.zh.md) 对其余 209 个包判定无效的形态。
+- 五个包发布了空的 `./invariant` companion（`dsh-token-usage`、`dsh-client-token-usage`、`dsh-token-usage-dashboard`、`dsh-step-timing`、`dsh-zoned-time`），各带一个源文件、公开子路径、发布条目、invariant 专属依赖边与 TypeScript 引用——正是 [omit-unneeded-invariant-companions](../../archived/simplification/2026-08-28-omit-unneeded-invariant-companions.md) 对其余 209 个包判定无效的形态。
 - `dsh-token-usage` 在 `src/types.ts` 旁提交了编译产物 `types.js`/`types.d.ts`/`.js.map` 残留。
 - 四个上游已删除包的构建产物目录（`code-runtime-python`、`agent-spine-demo`、`session-persistence-sqlite`、`tool-subagent-report`）残留在磁盘上，导致 `verify-tool-catalog` 的 `packages/*/tool-*` glob 发现不存在的包。
 - `CLAUDE.md`、`packages/CLAUDE.md`（git 符号链接）与 `apps/cli/tests/profiles/acp/cordis.yml` 被检出为包含目标路径的普通文本文件，`verify-cordis-config` 在 ACP profile 处失败。

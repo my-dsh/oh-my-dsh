@@ -8,7 +8,7 @@ English | [中文](2026-09-02-local-feature-surface-cleanup.zh.md)
 
 The fork's local feature commits (token-usage dashboard, step-timing/zoned-time utilities, session-attention) landed before upstream's `dsh-v0.1.2-alpha.5` merge and drifted from four repository gates:
 
-- Five packages published empty `./invariant` companions (`dsh-token-usage`, `dsh-client-token-usage`, `dsh-token-usage-dashboard`, `dsh-step-timing`, `dsh-zoned-time`), each carrying a source file, public subpath, publication entry, invariant-only dependency edges, and TypeScript references — the exact shape [omit-unneeded-invariant-companions](2026-08-28-omit-unneeded-invariant-companions.md) rejected for the other 209 packages.
+- Five packages published empty `./invariant` companions (`dsh-token-usage`, `dsh-client-token-usage`, `dsh-token-usage-dashboard`, `dsh-step-timing`, `dsh-zoned-time`), each carrying a source file, public subpath, publication entry, invariant-only dependency edges, and TypeScript references — the exact shape [omit-unneeded-invariant-companions](../../archived/simplification/2026-08-28-omit-unneeded-invariant-companions.md) rejected for the other 209 packages.
 - `dsh-token-usage` committed compiled `types.js`/`types.d.ts`/`.js.map` residue beside `src/types.ts`.
 - Four directories of build output for packages upstream deleted (`code-runtime-python`, `agent-spine-demo`, `session-persistence-sqlite`, `tool-subagent-report`) survived on disk, so `verify-tool-catalog`'s `packages/*/tool-*` glob found a nonexistent package.
 - `CLAUDE.md`, `packages/CLAUDE.md` (git symlinks), and `apps/cli/tests/profiles/acp/cordis.yml` had been checked out as plain-text files containing the target path, failing `verify-cordis-config` at the ACP profile.
