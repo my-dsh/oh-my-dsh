@@ -16,7 +16,7 @@ Status: proposed
 
 这三者今天都不提供**闭环**:reviewer 的判定回到产出 agent、一轮有界修复、再复审直到通过或到达迭代上限——全部记录在同一条 session log 里。skills 指向外部的人类 reviewer;subagent provider 能起子 agent，但不在父 agent 自己的轮次上闭合循环。这个缺口，而不是一个新的 provider registry 或新的 orchestrator，才是本 note 打算补上的东西。
 
-本 note 要抵抗的诱惑比这个缺口更大。此前的一份设计草稿提出过一个 `dsh-review-council` 插件，自带 `models/provider.ts`、`models/router.ts`、`core/orchestrator.ts`、`core/state-machine.ts`、`core/council.ts`、复杂度自动 router、多模型辩论、双盲 judge——大致是 harness 之内又造了一个 harness。其中大部分在重造已有机制:LLM capability seam 已经管 provider/model 选择([`packages/llm/llm/src/call-config.ts`](../../../../packages/llm/llm/src/call-config.ts));workflow engine 已经跑 model-authored fan-out([`packages/workflow`](../../../../packages/workflow/README.zh.md));Ralph 已经跑 fresh-agent 迭代循环([`tool-ralph`](../../../../packages/workflow/tool-ralph/README.zh.md))。造一套并行的运行时会重复这些 seam，并违反关于"拥有单一 seam"与"current-consumer evidence"的 package 规则。本 note 把提案收窄到那一个尚不存在的机制。
+本 note 要抵抗的诱惑比这个缺口更大。此前的一份设计草稿提出过一个 `dsh-review-council` 插件，自带 `models/provider.ts`、`models/router.ts`、`core/orchestrator.ts`、`core/state-machine.ts`、`core/council.ts`、复杂度自动 router、多模型辩论、双盲 judge——大致是 harness 之内又造了一个 harness。其中大部分在重造已有机制:LLM capability seam 已经管 provider/model 选择([`packages/llm/llm/src/call-config.ts`](../../../../packages/llm/llm/src/call-config.ts));workflow engine 已经跑 model-authored fan-out([`packages/workflow`](../../../../packages/workflow/README.zh.md));Ralph 已经跑 fresh-agent 迭代循环([`tool-ralph`](../../../../packages/experimental/tool-ralph/README.zh.md))。造一套并行的运行时会重复这些 seam，并违反关于"拥有单一 seam"与"current-consumer evidence"的 package 规则。本 note 把提案收窄到那一个尚不存在的机制。
 
 ## Proposal
 
