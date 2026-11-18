@@ -200,7 +200,7 @@ const homeAndGuide = pairedPages([
     label: { root: '社区插件', en: 'Community plugins' },
     sidebar: { root: 'zh-guide', en: 'en-guide' },
     section: { root: '集成', en: 'Integrations' },
-    order: 2,
+    order: 3,
   },
 ])
 
