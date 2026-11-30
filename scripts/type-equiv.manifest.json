@@ -813,6 +813,11 @@
     },
     {
       "doc": "docs/subsystems/tools.md",
+      "symbol": "ToolGuidance",
+      "source": "packages/core/tools/src/contracts.ts"
+    },
+    {
+      "doc": "docs/subsystems/tools.md",
       "symbol": "ValueSchemaSpec",
       "source": "packages/core/tools/src/schema.ts"
     },
@@ -864,7 +869,7 @@
     {
       "doc": "docs/subsystems/tools.md",
       "symbol": "PtcDispatchLog",
-      "source": "packages/core/tool-executor-ptc/src/runtime-types.ts"
+      "source": "packages/core/tool-registry-ptc/src/runtime-types.ts"
     },
     {
       "doc": "docs/subsystems/tools.md",
@@ -893,18 +898,8 @@
     },
     {
       "doc": "docs/subsystems/tools.md",
-      "symbol": "ToolActivationContext",
-      "source": "packages/core/tools/src/contracts.ts"
-    },
-    {
-      "doc": "docs/subsystems/tools.md",
-      "symbol": "ToolRegistrationOptions",
-      "source": "packages/core/tools/src/contracts.ts"
-    },
-    {
-      "doc": "docs/subsystems/tools.md",
-      "symbol": "ResolvedToolSet",
-      "source": "packages/core/tools/src/contracts.ts"
+      "symbol": "ToolRegistry",
+      "source": "packages/core/tools/src/registry.ts"
     },
     {
       "doc": "docs/subsystems/tools.md",
@@ -1380,6 +1375,11 @@
     },
     {
       "doc": "docs/subsystems/filesystem.md",
+      "symbol": "FsWriteBytesOutcome",
+      "source": "packages/fs/fs/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/filesystem.md",
       "symbol": "FsWriteOutcome",
       "source": "packages/fs/fs/src/types.ts"
     },
@@ -1572,6 +1572,16 @@
       "doc": "docs/subsystems/subagent.md",
       "symbol": "SubagentInterruptAuthority",
       "source": "packages/subagent/subagent/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/subagent.md",
+      "symbol": "SubagentSelectModelRequest",
+      "source": "packages/subagent/subagent/src/control-types.ts"
+    },
+    {
+      "doc": "docs/subsystems/subagent.md",
+      "symbol": "SubagentSelectModelReceipt",
+      "source": "packages/subagent/subagent/src/control-types.ts"
     },
     {
       "doc": "docs/subsystems/subagent.md",
@@ -2486,6 +2496,11 @@
     },
     {
       "doc": "docs/subsystems/forge.md",
+      "symbol": "ForgeRegistrationHandle",
+      "source": "packages/experimental/forge/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/forge.md",
       "symbol": "ForgeCommit",
       "source": "packages/experimental/forge/src/types.ts"
     },
@@ -2626,28 +2641,18 @@
     },
     {
       "doc": "docs/subsystems/tools.md",
-      "symbol": "ToolModelInput",
-      "source": "packages/core/tools/src/executor.ts"
-    },
-    {
-      "doc": "docs/subsystems/tools.md",
       "symbol": "ToolBatchInput",
-      "source": "packages/core/tools/src/executor.ts"
+      "source": "packages/core/tools/src/registry.ts"
     },
     {
       "doc": "docs/subsystems/tools.md",
       "symbol": "ToolCallResult",
-      "source": "packages/core/tools/src/executor.ts"
+      "source": "packages/core/tools/src/registry.ts"
     },
     {
       "doc": "docs/subsystems/tools.md",
       "symbol": "ToolBatchResult",
-      "source": "packages/core/tools/src/executor.ts"
-    },
-    {
-      "doc": "docs/subsystems/tools.md",
-      "symbol": "ToolExecutor",
-      "source": "packages/core/tools/src/executor.ts"
+      "source": "packages/core/tools/src/registry.ts"
     },
     {
       "doc": "docs/subsystems/core.md",
@@ -2762,6 +2767,16 @@
     {
       "doc": "docs/subsystems/forge.md",
       "symbol": "MergeRequest",
+      "source": "packages/experimental/forge/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/forge.md",
+      "symbol": "ChangeRequestAutoMerge",
+      "source": "packages/experimental/forge/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/forge.md",
+      "symbol": "AutoMergeRequest",
       "source": "packages/experimental/forge/src/types.ts"
     },
     {
@@ -2907,6 +2922,21 @@
     {
       "doc": "docs/subsystems/forge.md",
       "symbol": "ForgeLocalDiff",
+      "source": "packages/experimental/client-ui-forge/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/forge.md",
+      "symbol": "ForgeLocalWriteFile",
+      "source": "packages/experimental/client-ui-forge/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/forge.md",
+      "symbol": "ForgeLocalWrite",
+      "source": "packages/experimental/client-ui-forge/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/forge.md",
+      "symbol": "ForgeLocalWriteResult",
       "source": "packages/experimental/client-ui-forge/src/types.ts"
     },
     {
@@ -3112,6 +3142,16 @@
     {
       "doc": "docs/subsystems/forge.md",
       "symbol": "ChangeRequestLabel",
+      "source": "packages/experimental/forge/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/forge.md",
+      "symbol": "ChangeRequestActivityItem",
+      "source": "packages/experimental/forge/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/forge.md",
+      "symbol": "ChangeRequestActivity",
       "source": "packages/experimental/forge/src/types.ts"
     },
     {
