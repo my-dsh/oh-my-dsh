@@ -14,7 +14,9 @@
 import { describe, expect, it } from 'vitest'
 import { Context, Service } from '@deepseek-ai/cordis'
 import { ToolCallId, createAssistantMessage, createToolResultMessage } from '@deepseek-ai/dsh-llm'
-import SessionStore, { SessionId, type Session } from '@deepseek-ai/dsh-session'
+import { SessionId, type Session } from '@deepseek-ai/dsh-session'
+import SessionStore from '@deepseek-ai/dsh-session-store'
+import { createLiveSession, MemorySessionDataService } from '@deepseek-ai/dsh-agent-loop-testkit'
 import { apply as tokenUsageApply } from '../src/index.ts'
 import type { TokenUsageEventRecord } from '../src/types.ts'
 
@@ -35,9 +37,10 @@ class FakeStore extends Service {
 async function harness(): Promise<{ ctx: Context; store: FakeStore; session: Session }> {
   const ctx = new Context()
   await ctx.plugin(SessionStore)
+  await ctx.plugin(MemorySessionDataService)
   const store = new FakeStore(ctx)
   await ctx.plugin({ name: 'token-usage', inject: ['tokenUsageStore'], apply: tokenUsageApply })
-  const session = ctx.sessions.create(SessionId('capture'))
+  const session = await createLiveSession(ctx, { id: SessionId('capture') })
   return { ctx, store, session }
 }
 
