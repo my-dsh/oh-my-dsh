@@ -833,7 +833,7 @@
     },
     {
       "doc": "docs/subsystems/tools.md",
-      "symbol": "ToolEnvironmentMode",
+      "symbol": "ToolHostMode",
       "source": "packages/core/tools/src/contracts.ts"
     },
     {
@@ -1615,16 +1615,6 @@
     },
     {
       "doc": "docs/subsystems/subagent.md",
-      "symbol": "ContinuableCreateRequest",
-      "source": "packages/subagent/subagent/src/types.ts"
-    },
-    {
-      "doc": "docs/subsystems/subagent.md",
-      "symbol": "ContinuableCreateSpec",
-      "source": "packages/subagent/subagent/src/types.ts"
-    },
-    {
-      "doc": "docs/subsystems/subagent.md",
       "symbol": "SubagentResult",
       "source": "packages/subagent/subagent/src/types.ts"
     },
@@ -2210,8 +2200,18 @@
     },
     {
       "doc": "docs/subsystems/session-projection.md",
+      "symbol": "ProjectionStateMeta",
+      "source": "packages/session/session-projection/src/index.ts"
+    },
+    {
+      "doc": "docs/subsystems/session-projection.md",
       "symbol": "ProjectionSnapshot",
       "source": "packages/session/session-projection/src/index.ts"
+    },
+    {
+      "doc": "docs/subsystems/session-projection.md",
+      "symbol": "CachedSnapshotOptions",
+      "source": "packages/session/session-projection-cache/src/index.ts"
     },
     {
       "doc": "docs/subsystems/session-projection.md",
@@ -2537,6 +2537,11 @@
     {
       "doc": "docs/subsystems/forge.md",
       "symbol": "ChangeRequestState",
+      "source": "packages/experimental/forge/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/forge.md",
+      "symbol": "ChangeRequestStateChange",
       "source": "packages/experimental/forge/src/types.ts"
     },
     {
@@ -3218,6 +3223,36 @@
       "doc": "docs/subsystems/forge.md",
       "symbol": "ForgeAnnotationSource",
       "source": "packages/experimental/client-ui-forge/src/client/changes-service.ts"
+    },
+    {
+      "doc": "docs/subsystems/shell.md",
+      "symbol": "ShellDialect",
+      "source": "packages/shell/shell/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/shell.md",
+      "symbol": "ShellProgram",
+      "source": "packages/shell/shell/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/sandbox.md",
+      "symbol": "SandboxRunner",
+      "source": "packages/sandbox/sandbox/src/index.ts"
+    },
+    {
+      "doc": "docs/subsystems/sandbox.md",
+      "symbol": "SandboxBackendDescription",
+      "source": "packages/sandbox/sandbox/src/index.ts"
+    },
+    {
+      "doc": "docs/subsystems/otel.md",
+      "symbol": "ShellImplementation",
+      "source": "packages/telemetry/otel/src/types.ts"
+    },
+    {
+      "doc": "docs/subsystems/otel.md",
+      "symbol": "ExecutionEnvironmentSnapshot",
+      "source": "packages/telemetry/otel/src/types.ts"
     }
   ]
 }
