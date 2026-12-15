@@ -144,6 +144,9 @@ export const VIEWER_ENDPOINT_CLASSES = {
   'terminal/retain': 'owner-only', // owner terminals
   'terminal/shells': 'owner-only', // owner terminals
   'terminal/watch': 'owner-only', // owner terminals
+  'tokenUsage/dailySummary': 'owner-only', // owner token-usage dashboard; cross-session usage is not share-visible
+  'tokenUsage/dailySummaryRange': 'owner-only', // owner token-usage dashboard; cross-session usage is not share-visible
+  'tokenUsage/purge': 'owner-only', // owner token-usage retention
   'directoryPicker/createDirectory': 'owner-only', // owner filesystem picker
   'directoryPicker/list': 'owner-only', // owner filesystem picker
   'directoryPicker/pick': 'owner-only', // owner filesystem picker

@@ -20,7 +20,7 @@ import type {
   TokenUsageDailySummaryView,
   TokenUsageGroupView,
 } from '@deepseek-ai/dsh-api-remotes/client'
-import { Button, IconDataOutlineRegular, IconRefreshOutlineRegular, Modal } from '@deepseek-ai/dsh-client-ui-primitives'
+import { Button, IconDataOutlineRegular, IconRefreshOutlineRegular, Modal } from '@deepseek-ai/dsh-client-ui-primitives/client'
 import type { TokenUsageDashboardInjected } from './slots.ts'
 import {
   browserTimeZone, daysAgoLocalKey, endOfLastMonthLocalKey, formatCacheHit,
@@ -85,6 +85,34 @@ export function TokenUsageDashboard(props: TokenUsageDashboardProps) {
     void load({ mode, date, startDate, endDate })
   }, [open, mode, date, startDate, endDate, load])
 
+  // The preset buttons and the modal are wrapper components, so their handlers stay referentially stable.
+  const closePanel = useCallback(() => { setOpen(false) }, [])
+  const selectToday = useCallback(() => {
+    setMode('day')
+    setDate(todayLocalKey())
+  }, [])
+  const selectYesterday = useCallback(() => {
+    setMode('day')
+    setDate(yesterdayLocalKey())
+  }, [])
+  const selectLast7Days = useCallback(() => {
+    setMode('range')
+    setStartDate(daysAgoLocalKey(6))
+    setEndDate(todayLocalKey())
+  }, [])
+  const selectThisMonth = useCallback(() => {
+    const today = todayLocalKey()
+    setMode('range')
+    setStartDate(startOfMonth(today))
+    setEndDate(today)
+  }, [])
+  const selectLastMonth = useCallback(() => {
+    setMode('range')
+    setStartDate(startOfLastMonthLocalKey())
+    setEndDate(endOfLastMonthLocalKey())
+  }, [])
+  const refresh = useCallback(() => { void load({ mode, date, startDate, endDate }) }, [load, mode, date, startDate, endDate])
+
   return (
     <>
       <button
@@ -97,7 +125,7 @@ export function TokenUsageDashboard(props: TokenUsageDashboardProps) {
       </button>
       <Modal
         open={open}
-        onClose={() => { setOpen(false) }}
+        onClose={closePanel}
         title={t('panel.title')}
         closeLabel={t('close')}
         className={clsx(css.modal)}
@@ -109,11 +137,7 @@ export function TokenUsageDashboard(props: TokenUsageDashboardProps) {
               size="sm"
               variant={mode === 'day' && date === todayLocalKey() ? 'primary' : 'ghost'}
               className={css.preset}
-              onClick={() => {
-                const today = todayLocalKey()
-                setMode('day')
-                setDate(today)
-              }}
+              onClick={selectToday}
             >
               {t('preset.today')}
             </Button>
@@ -121,11 +145,7 @@ export function TokenUsageDashboard(props: TokenUsageDashboardProps) {
               size="sm"
               variant={mode === 'day' && date === yesterdayLocalKey() ? 'primary' : 'ghost'}
               className={css.preset}
-              onClick={() => {
-                const yesterday = yesterdayLocalKey()
-                setMode('day')
-                setDate(yesterday)
-              }}
+              onClick={selectYesterday}
             >
               {t('preset.yesterday')}
             </Button>
@@ -133,13 +153,7 @@ export function TokenUsageDashboard(props: TokenUsageDashboardProps) {
               size="sm"
               variant={mode === 'range' && startDate === daysAgoLocalKey(6) && endDate === todayLocalKey() ? 'primary' : 'ghost'}
               className={css.preset}
-              onClick={() => {
-                const today = todayLocalKey()
-                const start = daysAgoLocalKey(6)
-                setMode('range')
-                setStartDate(start)
-                setEndDate(today)
-              }}
+              onClick={selectLast7Days}
             >
               {t('preset.last7')}
             </Button>
@@ -147,13 +161,7 @@ export function TokenUsageDashboard(props: TokenUsageDashboardProps) {
               size="sm"
               variant={mode === 'range' && startDate === startOfMonthLocalKey() && endDate === todayLocalKey() ? 'primary' : 'ghost'}
               className={css.preset}
-              onClick={() => {
-                const today = todayLocalKey()
-                const start = startOfMonth(today)
-                setMode('range')
-                setStartDate(start)
-                setEndDate(today)
-              }}
+              onClick={selectThisMonth}
             >
               {t('preset.thisMonth')}
             </Button>
@@ -161,13 +169,7 @@ export function TokenUsageDashboard(props: TokenUsageDashboardProps) {
               size="sm"
               variant={mode === 'range' && startDate === startOfLastMonthLocalKey() && endDate === endOfLastMonthLocalKey() ? 'primary' : 'ghost'}
               className={css.preset}
-              onClick={() => {
-                const start = startOfLastMonthLocalKey()
-                const end = endOfLastMonthLocalKey()
-                setMode('range')
-                setStartDate(start)
-                setEndDate(end)
-              }}
+              onClick={selectLastMonth}
             >
               {t('preset.lastMonth')}
             </Button>
@@ -198,7 +200,7 @@ export function TokenUsageDashboard(props: TokenUsageDashboardProps) {
             variant="ghost"
             icon={<IconRefreshOutlineRegular size={14} />}
             disabled={status === 'loading'}
-            onClick={() => { void load({ mode, date, startDate, endDate }) }}
+            onClick={refresh}
             className={css.refreshButton}
           >
             {t('refresh')}
