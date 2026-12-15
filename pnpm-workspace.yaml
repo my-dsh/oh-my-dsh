@@ -59,6 +59,9 @@ allowBuilds:
   electron-winstaller: false
   # Store-index rewriting only needs msgpackr's portable JavaScript codec.
   msgpackr-extract: false
+  # pnpm installs its pinned manager version as a dependency; its preinstall only
+  # fetches a standalone binary, which the running pnpm already provides.
+  pnpm: false
   # The Feishu plugin's CLI downloads its native binary from GitHub Releases or npmmirror.
   # Repository installs skip it; profiles that install the plugin approve it separately.
   # Update the version here together with packages/connector/feishu/package.json.
