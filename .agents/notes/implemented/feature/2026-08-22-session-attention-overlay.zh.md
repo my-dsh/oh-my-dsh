@@ -38,6 +38,6 @@ Status: implemented
 
 ## 相关
 
-- [槽位系统标准](../architecture/2026-07-22-slot-type-chain-implementation.zh.md)——覆盖层条目使用的 `ctx.slots.inject` 延迟注册。
+- [槽位系统标准](../../archived/architecture/2026-07-22-slot-type-chain-implementation.md)——覆盖层条目使用的 `ctx.slots.inject` 延迟注册。
 - [包不变量运行时契约](../../archived/architecture/2026-07-19-package-invariant-runtime-contracts.md)——本包遵循的空不变量伴随模式。
 - [修复 pendingInteraction 数据流与独立 bundle](../bug-fix/2026-08-28-session-attention-pending-interaction-fix.zh.md)——数据源修复与 bundle 提取。

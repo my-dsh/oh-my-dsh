@@ -38,6 +38,6 @@ A user with a backgrounded tab sees the reminder in the tab title and, on return
 
 ## Related
 
-- [Slot system standard](../architecture/2026-07-22-slot-type-chain-implementation.md) — the `ctx.slots.inject` deferred registration the overlay entry uses.
+- [Slot system standard](../../archived/architecture/2026-07-22-slot-type-chain-implementation.md) — the `ctx.slots.inject` deferred registration the overlay entry uses.
 - [Package invariant runtime contracts](../../archived/architecture/2026-07-19-package-invariant-runtime-contracts.md) — the empty-invariant companion pattern the package follows.
 - [Fix pendingInteraction data flow and standalone bundle](../bug-fix/2026-08-28-session-attention-pending-interaction-fix.md) — the data source fix and bundle extraction.

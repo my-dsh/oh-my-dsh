@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-token-usage",
   "description": "Cross-session token-usage persistence: a SQLite-backed TokenUsageStore Service Definition that captures per-request provider-reported usage from the session firehose for daily, per-(provider, model) aggregation",
-  "version": "0.2.0-rc.2",
+  "version": "0.3.0-rc.2",
   "publishConfig": {
     "access": "public"
   },
@@ -47,11 +47,14 @@
     "lib/sqlite-provider.js",
     "lib/types/**/*.js",
     "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
     "lib/typert.host.js",
     "lib/typert.host.d.ts",
     "lib/typert.remote-client.js",
     "lib/typert.remote-client.d.ts",
-    "lib/typert.remote-client.d.ts.map"
+    "lib/typert.remote-client.d.ts.map",
+    "src"
   ],
   "license": "MIT",
   "peerDependencies": {
