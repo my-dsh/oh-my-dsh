@@ -64,55 +64,28 @@ export function resolveChildDepth(parent: Agent, maxDepth: number | undefined): 
 }
 
 /**
- * Capture the parent's current model choice and configured output controls.
- * A recorded choice applies even before the parent uses it in a request;
- * adapter-defaulted effort remains unselected.
- * @param parent - delegating parent Agent.
- * @returns detached Agent options for child-option merging.
- */
-export function parentAgentOptionsForDelegation(parent: Agent): AgentOptions {
-  const {
-    provider: _createdProvider,
-    model: _createdModel,
-    reasoningEffort: _createdReasoningEffort,
-    ...createdOptions
-  } = parent.options
-  return {
-    ...createdOptions,
-    ...parent.model.current(),
-  }
-}
-
-/**
- * Resolve the child's `AgentOptions`: the parent's provider/model,
- * reasoning-effort, and maxTokens values unless the request overrides them,
- * stamped with the child's own delegation depth. Changing the route without
- * naming an effort clears the parent's route-owned effort so the selected
- * model resolves its own default.
+ * Inherit the parent's current model choice and output limit, then apply child overrides.
+ * A new selection takes effect before the parent's next request. A change of
+ * provider or model clears inherited effort so the new model can use its default.
  * @param parent - the delegating parent whose route the child inherits.
  * @param requested - per-child overrides, if any.
  * @param childDepth - the resolved delegation depth to stamp.
- * @returns the resolved options for `ctx.agents.create()`.
+ * @returns the resolved options for a fresh or forked child.
  */
 export function resolveChildAgentOptions(
   parent: Agent,
   requested: AgentOptions | undefined,
   childDepth: number,
 ): AgentOptions {
-  const parentOptions = parentAgentOptionsForDelegation(parent)
-  const parentProvider = parentOptions.provider
-  const parentModel = parentOptions.model
-  const parentReasoningEffort = parentOptions.reasoningEffort
-  const parentMaxTokens = parentOptions.maxTokens
+  const selection = parent.model.current()
+  const { maxTokens } = parent.options
   const resolved: AgentOptions = {
-    ...parentProvider !== undefined ? { provider: parentProvider } : {},
-    ...parentModel !== undefined ? { model: parentModel } : {},
-    ...parentReasoningEffort !== undefined ? { reasoningEffort: parentReasoningEffort } : {},
-    ...parentMaxTokens !== undefined ? { maxTokens: parentMaxTokens } : {},
+    ...selection,
+    ...maxTokens === undefined ? {} : { maxTokens },
     ...requested,
     subagentDepth: childDepth,
   }
-  const routeChanged = resolved.provider !== parentProvider || resolved.model !== parentModel
+  const routeChanged = resolved.provider !== selection?.provider || resolved.model !== selection?.model
   if (routeChanged && requested?.reasoningEffort === undefined) delete resolved.reasoningEffort
   return resolved
 }
@@ -120,15 +93,14 @@ export function resolveChildAgentOptions(
 /**
  * Build the child session's durable creation metadata: the parent's workspace,
  * its direct lineage, coarse product origin, the recursion budget that must
- * survive persistence, the composition the child runs under, and the seeded
- * marker the manager adds when it creates the child from inherited history.
+ * survive persistence, and the composition the child runs under.
  *
  * Omitted selection uses the parent's live composition, including any switch
  * made while the parent was blank.
  * @param parent - the delegating parent agent.
  * @param childDepth - the resolved delegation depth to persist.
  * @param selectedPreset - independent selection, or omission to inherit the parent.
- * @returns the `meta` for `ctx.agents.create()`.
+ * @returns header fields for a fresh or forked child.
  */
 export function childSessionMeta(
   parent: Agent,
